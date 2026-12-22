@@ -23,94 +23,82 @@ class AppStrings {
     return buffer.toString();
   }
 
+  // Header
   String get appName => 'EduFlow';
-  String get schoolName => text(bn: 'আদর্শ বিদ্যাপীঠ', en: 'Adarsha Vidyapith');
-  String get schoolSubtitle => text(
-        bn: 'স্কুল ম্যানেজমেন্ট সিস্টেম',
-        en: 'School Management System',
+  String get principalName => text(
+        bn: 'আদর্শ বিদ্যাপীঠ (অ্যাডমিন)',
+        en: 'Adarsha Vidyapith (Admin)',
       );
-  String get sessionBadge => text(bn: 'সেশন ২০২৬', en: 'Session 2026');
-  String get searchHint => text(
-        bn: 'শিক্ষার্থী, শিক্ষক বা নোটিশ খুঁজুন...',
-        en: 'Search students, teachers or notices...',
+  String get schoolMeta => text(
+        bn: 'EIIN: ১২৩৪৫৬ • সেশন ২০২৬',
+        en: 'EIIN: 123456 • Session 2026',
       );
+  String get notificationsTitle => text(bn: 'বিজ্ঞপ্তি', en: 'Notifications');
+  String get close => text(bn: 'বন্ধ করুন', en: 'Close');
 
-  // Greeting / Hero
-  String get heroGreeting => text(
-        bn: 'শুভ সকাল, প্রধান শিক্ষক',
-        en: 'Good Morning, Principal',
-      );
-  String get heroDate => text(
-        bn: 'মঙ্গলবার, ২২ ডিসেম্বর ২০২৬',
-        en: 'Tuesday, 22 December 2026',
-      );
-  String get heroSummary => text(
-        bn: 'আজকের উপস্থিতি ৯৪.৬% এবং ৩টি নতুন নোটিশ প্রকাশের অপেক্ষায় রয়েছে।',
-        en: 'Today’s attendance is 94.6% with 3 notices ready for review.',
-      );
-  String get newAdmission => text(bn: 'নতুন ভর্তি', en: 'New Admission');
-  String get takeAttendance => text(bn: 'উপস্থিতি নিন', en: 'Take Attendance');
+  // Card 1: Fund balance + Attendance summary
+  String get currentFund => text(bn: 'বর্তমান তহবিল', en: 'Current Fund');
+  String get currentFundAmount => text(bn: '৳ ৩,৮০,৩০০', en: '৳ 380,300');
+  String get todayAttendanceLabel => text(bn: 'উপস্থিতি', en: 'Attendance');
+  String get todayAttendanceValue => text(bn: '৯৪.৬%', en: '94.6%');
 
-  // Navigation
-  String get navDashboard => text(bn: 'ড্যাশবোর্ড', en: 'Dashboard');
+  String get incomeLabel => text(bn: 'আয়', en: 'Income');
+  String get incomeAmount => text(bn: '৳ ৫,৬৩,৮০০', en: '৳ 563,800');
+  String get expenseLabel => text(bn: 'ব্যয়', en: 'Expense');
+  String get expenseAmount => text(bn: '৳ ১,৮৩,৫০০', en: '৳ 183,500');
+  String get dueLabel => text(bn: 'বকেয়া ফি', en: 'Fee Due');
+  String get dueAmount => text(bn: '৳ ৫২,৫০০', en: '৳ 52,500');
+
+  // Card 2: Today's attendance / tasks CTA
+  String get todayTotalStudents => text(
+        bn: 'আজকের মোট উপস্থিতি',
+        en: "Today's Attendance",
+      );
+  String get todayPresentCount => text(
+        bn: '১,১৮১ / ১,২৪৮ জন',
+        en: '1,181 / 1,248 Students',
+      );
+  String get takeAttendanceCta => text(bn: 'উপস্থিতি নিন', en: 'Take Roll');
+
+  // Card 3: Quick financial buttons + Recent transactions
+  String get addIncomeBtn => text(bn: 'ফি আদায়', en: 'Collect Fee');
+  String get addExpenseBtn => text(bn: 'খরচ', en: 'Expense');
+  String get walletTooltip => text(bn: 'হিসাব ও রশিদ', en: 'Fees & Receipts');
+  String get recentTransactions => text(
+        bn: 'সাম্প্রতিক লেনদেন',
+        en: 'Recent Transactions',
+      );
+  String get seeAll => text(bn: 'সব দেখুন', en: 'See all');
+  String get incomeTag => text(bn: 'আয়', en: 'Income');
+  String get expenseTag => text(bn: 'ব্যয়', en: 'Expense');
+
+  // Section 4: 3 Pastel Highlight Cards
+  String get featureStudents => text(bn: 'শিক্ষার্থী ও ক্লাস', en: 'Students');
+  String get featureDues => text(bn: 'বকেয়া ও রশিদ', en: 'Fee & Dues');
+  String get featureAi => text(bn: 'AI প্রশ্ন ও রিপোর্ট', en: 'AI & Reports');
+
+  // Section 5: Quick icon menu grid
+  String get menuTeachers => text(bn: 'শিক্ষক ও স্টাফ', en: 'Teachers');
+  String get menuRoutine => text(bn: 'ক্লাস রুটিন', en: 'Routine');
+  String get menuExams => text(bn: 'পরীক্ষা ও ফল', en: 'Exams');
+  String get menuNotices => text(bn: 'নোটিশ ও অ্যালার্ম', en: 'Notices');
+  String get menuAdmission => text(bn: 'নতুন ভর্তি', en: 'Admission');
+  String get menuGuardians => text(bn: 'অভিভাবক', en: 'Guardians');
+  String get menuLibrary => text(bn: 'লাইব্রেরি', en: 'Library');
+  String get menuTransport => text(bn: 'পরিবহন', en: 'Transport');
+
+  // Notices Card
+  String get noticeBoardTitle => text(bn: 'জরুরি নোটিশ বোর্ড', en: 'Notice Board');
+
+  // Bottom Navigation
   String get navHome => text(bn: 'হোম', en: 'Home');
-  String get navStudents => text(bn: 'শিক্ষার্থী', en: 'Students');
-  String get navTeachers => text(bn: 'শিক্ষক', en: 'Teachers');
-  String get navAttendance => text(bn: 'উপস্থিতি', en: 'Attendance');
-  String get navFees => text(bn: 'ফি আদায়', en: 'Fees');
-  String get navExams => text(bn: 'পরীক্ষা ও ফল', en: 'Exams');
-  String get navRoutine => text(bn: 'ক্লাস রুটিন', en: 'Routine');
-  String get navNotices => text(bn: 'নোটিশ', en: 'Notices');
-  String get navSettings => text(bn: 'সেটিংস', en: 'Settings');
-  String get navMore => text(bn: 'আরো', en: 'More');
-
-  // Section Titles
-  String get sectionOverview => text(bn: 'আজকের সারসংক্ষেপ', en: "Today's Overview");
-  String get sectionQuickActions => text(bn: 'দ্রুত কাজসমূহ', en: 'Quick Actions');
-  String get sectionAttendanceTrend => text(
-        bn: 'সাপ্তাহিক উপস্থিতির হার',
-        en: 'Weekly Attendance Trend',
-      );
-  String get sectionAttendanceSubtitle => text(
-        bn: 'শনিবার থেকে বৃহস্পতিবার (সর্বশেষ ৭ দিন)',
-        en: 'Saturday to Thursday (last school week)',
-      );
-  String get sectionNotices => text(bn: 'নোটিশ বোর্ড', en: 'Notice Board');
-  String get sectionEvents => text(bn: 'আসন্ন সময়সূচি', en: 'Upcoming Events');
-  String get sectionFeeProgress => text(
-        bn: 'শ্রেণিভিত্তিক ফি সংগ্রহ',
-        en: 'Class-wise Fee Collection',
-      );
-  String get sectionRecentActivity => text(
-        bn: 'সাম্প্রতিক কার্যক্রম',
-        en: 'Recent Activity',
-      );
-  String get viewAll => text(bn: 'সব দেখুন', en: 'View all');
-  String get comingSoonBadge => text(bn: 'পরের ধাপে', en: 'Next step');
+  String get navClasses => text(bn: 'শ্রেণি', en: 'Classes');
+  String get navAccounts => text(bn: 'হিসাব', en: 'Accounts');
+  String get navAccount => text(bn: 'অ্যাকাউন্ট', en: 'Account');
+  String get voiceEntry => text(bn: 'ভয়েস এন্ট্রি', en: 'Voice Entry');
 
   String comingSoonMessage(String moduleName) => text(
-        bn: '“$moduleName” মডিউলটি পরের ধাপে যুক্ত করা হবে। এখন হোমপেজ ডিজাইন তৈরি হয়েছে।',
-        en: 'The “$moduleName” module will be built next. This release focuses on the homepage.',
+        bn: '“$moduleName” পেজটি পরের ধাপে যুক্ত করা হবে। এখন হোমপেজ ডিজাইন তৈরি হয়েছে।',
+        en: 'The “$moduleName” page will be added next. This step focuses on the homepage design.',
       );
-
-  // KPI Labels
-  String get totalStudents => text(bn: 'মোট শিক্ষার্থী', en: 'Total Students');
-  String get totalTeachers => text(bn: 'শিক্ষক ও কর্মী', en: 'Teachers & Staff');
-  String get presentToday => text(bn: 'আজকের উপস্থিতি', en: "Today's Attendance");
-  String get monthlyFees => text(bn: 'মাসিক ফি আদায়', en: 'Monthly Fees');
-
-  String get studentsSub => text(bn: '১,১৮১ জন আজ উপস্থিত', en: '1,181 present today');
-  String get teachersSub => text(bn: '৫৮ জন শিক্ষক, ৬ জন কর্মী', en: '58 teachers, 6 staff');
-  String get attendanceSub => text(bn: 'গত সপ্তাহের চেয়ে +১.৮%', en: '+1.8% vs last week');
-  String get feesSub => text(bn: 'লক্ষ্যমাত্রার ৮৬% সম্পন্ন', en: '86% of monthly target');
-
-  String get avgLabel => text(bn: 'গড় উপস্থিতি', en: 'Average');
-  String get targetLabel => text(bn: 'লক্ষ্যমাত্রা: ৯২%', en: 'Target: 92%');
-  String get notificationsTitle => text(bn: 'বিজ্ঞপ্তি', en: 'Notifications');
-  String get adminRole => text(bn: 'প্রধান শিক্ষক', en: 'Principal');
-  String get demoDataNote => text(
-        bn: 'ডেমো ডেটা • লোকাল মোড (ডাটাবেস ছাড়া)',
-        en: 'Demo data • Local UI mode (no backend yet)',
-      );
-  String get close => text(bn: 'বন্ধ করুন', en: 'Close');
 }
